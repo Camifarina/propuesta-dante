@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boceto · Inicio · Dante Lomas</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/estilos.css">
+<style>
+.hero{padding:72px 0 80px}
+.hero .wrap{display:flex;flex-wrap:wrap;gap:56px;align-items:center}
+.hero-texto{flex:1 1 520px;min-width:0}
+.hero h1{margin:28px 0 0;font-size:64px;line-height:1.04;font-weight:800;letter-spacing:-.01em}
+.hero p{margin:28px 0 0;max-width:540px;font-size:21px;line-height:1.5;font-weight:500;color:var(--negro)}
+.hero .acciones{margin-top:36px;display:flex;flex-wrap:wrap;gap:16px}
+.hero .btn{min-height:56px;font-size:18px}
+.test{flex:1 1 420px;min-width:0;padding:36px;border-radius:32px;background:#fff;border:1px solid var(--gris-200)}
+.test-cab{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.test h2{margin:0;font-size:22px;font-weight:800}
+.test .gratis{padding:6px 16px;border-radius:999px;background:var(--celeste);font-size:14px;font-weight:800}
+.test .sub{margin:8px 0 0;font-size:16px;font-weight:600;color:var(--gris-600)}
+.test .pregunta{margin:28px 0 0;font-size:24px;line-height:1.3;font-weight:700}
+.opciones{margin-top:20px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.opcion{min-height:56px;padding:12px 16px;border-radius:16px;border:2px solid var(--gris-200);background:#fff;color:var(--navy);font:inherit;font-size:18px;font-weight:700;text-align:left;cursor:pointer}
+.opcion.correcta{background:var(--celeste-100);border-color:var(--navy)}
+.opcion.incorrecta{background:var(--gris-100);border-color:var(--gris-600)}
+.respuesta{margin-top:20px}
+.respuesta p{margin:0;font-size:17px;line-height:1.45;font-weight:600;color:var(--negro)}
+.respuesta .btn{margin-top:16px;min-height:48px;font-size:16px}
+.franja{background:#fff;border-top:1px solid var(--gris-200);border-bottom:1px solid var(--gris-200)}
+.franja .wrap{padding-top:64px;padding-bottom:64px}
+.niveles{margin:36px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.niveles li{padding:20px;border-radius:20px;background:var(--celeste-100)}
+.niveles strong{display:block;font-size:30px;font-weight:800}
+.niveles span{font-size:16px;font-weight:600}
+.bloque-pag{padding:72px 0}
+.cab-seccion{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:16px}
+.cab-seccion a{font-size:18px;font-weight:700}
+.curso{padding:28px;display:flex;flex-direction:column;gap:14px}
+.curso h3{margin:0;font-size:24px;font-weight:800}
+.curso .prof{margin:-6px 0 0;font-size:16px;font-weight:700}
+.curso .datos{margin:0;font-size:17px;line-height:1.5;font-weight:600;color:var(--negro)}
+.curso .precio{margin:0;font-size:17px;font-weight:700}
+.curso .btn{align-self:flex-start;min-height:48px;font-size:16px}
+.resena{margin:0;padding:28px;background:var(--crema);border-radius:32px;display:flex;flex-direction:column;gap:14px}
+.resena .estrellas{font-size:20px;letter-spacing:2px}
+.resena p{margin:0;font-size:18px;line-height:1.5;font-weight:500;color:var(--negro)}
+.resena footer{font-size:15px;font-weight:700}
+.resena footer span{font-weight:600;color:var(--gris-600)}
+.plida{background:var(--celeste-100)}
+.plida .wrap{padding-top:64px;padding-bottom:64px;display:flex;flex-wrap:wrap;gap:32px;align-items:center;justify-content:space-between}
+.plida p{margin:14px 0 0;max-width:620px;font-size:18px;line-height:1.5;font-weight:500;color:var(--negro)}
+.meses{margin-top:28px;display:flex;flex-wrap:wrap;gap:10px}
+.meses .chip{min-height:48px;padding:0 24px;font-size:17px}
+.eventos{margin:28px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:14px}
+.evento{display:flex;gap:24px;align-items:center;padding:20px 28px;background:#fff;border-radius:24px;border:1px solid var(--gris-200)}
+.evento .fecha{flex:0 0 72px;text-align:center}
+.evento .fecha strong{display:block;font-size:36px;line-height:1;font-weight:800}
+.evento .fecha span{font-size:15px;font-weight:700;color:var(--gris-600)}
+.evento .cat{display:inline-block;padding:3px 12px;border-radius:999px;background:var(--celeste-100);font-size:13px;font-weight:800}
+.evento h3{margin:8px 0 0;font-size:21px;font-weight:800}
+.evento p{margin:4px 0 0;font-size:16px;font-weight:600;color:var(--negro)}
+.alumnos{padding:40px;border-radius:32px;border:2px solid var(--navy);background:#fff;display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
+.alumnos h2{margin:0;font-size:32px;font-weight:800}
+.alumnos p{margin:10px 0 0;max-width:600px;font-size:18px;line-height:1.5;font-weight:500;color:var(--negro)}
+@media (max-width:760px){
+  .hero{padding:40px 0 56px}
+  .hero h1{font-size:40px}
+  .hero p{font-size:18px}
+  .test{padding:24px}
+  .bloque-pag{padding:56px 0}
+  .alumnos{padding:28px}
+  .evento{padding:18px 20px;gap:16px}
+}
+</style>
+</head>
+<body>
+
+<div class="aviso-boceto">
+<div class="wrap">
+<span>Boceto de la web nueva · datos de ejemplo</span>
+<nav aria-label="Pantallas del boceto"><a href="../index.html">Volver a la propuesta</a><a href="inicio.html" aria-current="page">Inicio</a><a href="cursos.html">Cursos</a><a href="inscripcion.html">Inscripción</a><a href="panel.html">Panel</a></nav>
+</div>
+</div>
+
+<header class="encabezado">
+<div class="wrap">
+<a class="logo" href="inicio.html"><img src="../assets/logo-dante-lomas.png" alt="Società Dante Alighieri · Lomas de Zamora, ir al inicio" width="141" height="52"></a>
+<button type="button" class="hamburguesa" aria-expanded="false" aria-controls="menu-principal"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg><span class="hamburguesa-texto">Menú</span></button>
+<nav id="menu-principal" class="menu" aria-label="Menú principal">
+<a href="#inicio">La Dante</a>
+<a href="cursos.html">Cursos</a>
+<a href="#test">Test de nivel</a>
+<a href="#certificacion">Certificación</a>
+<a href="#agenda">Agenda</a>
+<a href="#contacto">Contacto</a>
+<a class="btn" href="inscripcion.html">Ingresar / Inscribirme</a>
+</nav>
+</div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+<div class="wrap">
+<div class="hero-texto">
+<span class="pastilla">Inscripciones ciclo 2027</span>
+<h1>Aprendé <span class="resaltado">italiano</span> en Lomas de Zamora</h1>
+<p>Cursos para adultos, presenciales y virtuales, desde las primeras palabras hasta el nivel avanzado.</p>
+<div class="acciones">
+<a class="btn" href="#test">Hacer el test de nivel</a>
+<a class="btn btn-sec" href="cursos.html">Ver cursos</a>
+</div>
+</div>
+<div class="test" id="test">
+<div class="test-cab"><h2>Test de nivel</h2><span class="gratis">Gratis · sin registrarte</span></div>
+<p class="sub">Probá la primera pregunta acá mismo.</p>
+<p class="pregunta" id="pregunta">¿Cómo se saluda a la mañana en italiano?</p>
+<div class="opciones" role="group" aria-labelledby="pregunta">
+<button type="button" class="opcion">Buonasera</button>
+<button type="button" class="opcion">Buongiorno</button>
+<button type="button" class="opcion">Buonanotte</button>
+<button type="button" class="opcion">Arrivederci</button>
+</div>
+<div class="respuesta" id="respuesta" hidden>
+<p role="status" id="respuesta-texto"></p>
+<a class="btn" href="#test">Seguir con el test</a>
+</div>
+</div>
+</div>
+</section>
+
+<section class="franja">
+<div class="wrap">
+<h2 class="seccion-titulo">Seis niveles, de «ciao» a hablar con soltura</h2>
+<p style="margin:12px 0 0;font-size:18px;font-weight:500;color:var(--negro)">Según el Marco Común Europeo de Referencia. El test te dice por cuál empezar.</p>
+<ol class="niveles">
+<li><strong>A1</strong><span>Primeros pasos</span></li>
+<li><strong>A2</strong><span>Básico</span></li>
+<li><strong>B1</strong><span>Intermedio</span></li>
+<li><strong>B2</strong><span>Intermedio alto</span></li>
+<li><strong>C1</strong><span>Avanzado</span></li>
+<li><strong>C2</strong><span>Dominio</span></li>
+</ol>
+</div>
+</section>
+
+<section class="bloque-pag">
+<div class="wrap">
+<div class="cab-seccion"><h2 class="seccion-titulo">Próximos cursos</h2><a href="cursos.html">Ver todos los cursos</a></div>
+<div class="grilla-tarjetas" style="margin-top:32px">
+<article class="tarjeta curso">
+<div style="display:flex;gap:8px;flex-wrap:wrap"><span class="etiqueta nivel">A1</span><span class="etiqueta modo">Presencial</span></div>
+<h3>Italiano 1</h3>
+<p class="prof">Con [Nombre de la profesora]</p>
+<p class="datos">Lunes y miércoles, 18 a 20 h<br>Desde el 8 de marzo</p>
+<p class="precio">$[cuota] por mes</p>
+<a class="btn" href="inscripcion.html">Inscribirme</a>
+</article>
+<article class="tarjeta curso">
+<div style="display:flex;gap:8px;flex-wrap:wrap"><span class="etiqueta nivel">A1</span><span class="etiqueta modo">Virtual</span></div>
+<h3>Italiano 1</h3>
+<p class="prof">Con [Nombre de la profesora]</p>
+<p class="datos">Martes y jueves, 19 a 21 h<br>Desde el 9 de marzo</p>
+<p class="precio">$[cuota] por mes</p>
+<a class="btn" href="inscripcion.html">Inscribirme</a>
+</article>
+<article class="tarjeta curso">
+<div style="display:flex;gap:8px;flex-wrap:wrap"><span class="etiqueta nivel">B1</span><span class="etiqueta modo">Presencial</span></div>
+<h3>Preparación PLIDA B1</h3>
+<p class="prof">Con [Nombre de la profesora]</p>
+<p class="datos">Sábados, 10 a 13 h<br>Desde el 13 de marzo</p>
+<p class="precio">$[cuota] por mes</p>
+<a class="btn" href="inscripcion.html">Inscribirme</a>
+</article>
+</div>
+</div>
+</section>
+
+<section class="franja" id="opiniones">
+<div class="wrap">
+<div class="cab-seccion" style="align-items:flex-end">
+<div>
+<h2 class="seccion-titulo">Lo que dicen nuestros alumnos</h2>
+<p style="margin:10px 0 0;font-size:18px;font-weight:700"><span aria-hidden="true">★</span> [4,9] de 5 · [cantidad] reseñas en Google</p>
+</div>
+<a href="#opiniones">Ver todas las reseñas en Google</a>
+</div>
+<div class="grilla-tarjetas" style="margin-top:32px">
+<blockquote class="resena"><span class="estrellas" role="img" aria-label="[Cantidad] de 5 estrellas">★★★★★</span><p>[Texto de una reseña real del perfil de Google de la Dante]</p><footer>[Nombre] <span>· Reseña de Google · [fecha]</span></footer></blockquote>
+<blockquote class="resena"><span class="estrellas" role="img" aria-label="[Cantidad] de 5 estrellas">★★★★★</span><p>[Texto de una reseña real del perfil de Google de la Dante]</p><footer>[Nombre] <span>· Reseña de Google · [fecha]</span></footer></blockquote>
+<blockquote class="resena"><span class="estrellas" role="img" aria-label="[Cantidad] de 5 estrellas">★★★★★</span><p>[Texto de una reseña real del perfil de Google de la Dante]</p><footer>[Nombre] <span>· Reseña de Google · [fecha]</span></footer></blockquote>
+</div>
+<div style="margin-top:28px;display:flex;flex-wrap:wrap;align-items:center;gap:16px">
+<p style="margin:0;font-size:17px;font-weight:600;color:var(--negro)">¿Cursaste en la Dante? Contanos cómo te fue.</p>
+<a class="btn btn-sec" href="#opiniones" style="min-height:48px;font-size:16px">Dejar una reseña en Google</a>
+</div>
+</div>
+</section>
+
+<section class="plida" id="certificacion">
+<div class="wrap">
+<div style="flex:1 1 520px;min-width:0">
+<h2 class="seccion-titulo">Rendí el <span class="resaltado">PLIDA</span> en la Dante</h2>
+<p>La certificación oficial de italiano de la Società Dante Alighieri, para estudiar, trabajar o tramitar la ciudadanía.</p>
+</div>
+<a class="btn" href="#certificacion" style="min-height:56px;font-size:18px">Ver fechas de examen</a>
+</div>
+</section>
+
+<section class="bloque-pag" id="agenda">
+<div class="wrap">
+<h2 class="seccion-titulo">Agenda de la Dante</h2>
+<p style="margin:12px 0 0;font-size:16px;font-weight:600;color:var(--gris-600)">Eventos y fechas de ejemplo.</p>
+<div class="meses" role="group" aria-label="Elegir mes">
+<button type="button" class="chip activo" aria-pressed="true" data-mes="dic">Diciembre</button>
+<button type="button" class="chip" aria-pressed="false" data-mes="ene">Enero</button>
+<button type="button" class="chip" aria-pressed="false" data-mes="feb">Febrero</button>
+<button type="button" class="chip" aria-pressed="false" data-mes="mar">Marzo</button>
+</div>
+<ul class="eventos" id="eventos" aria-live="polite"></ul>
+</div>
+</section>
+
+<section class="bloque-pag" style="padding-top:0" id="alumnos">
+<div class="wrap">
+<div class="alumnos">
+<div style="flex:1 1 480px;min-width:0">
+<h2>¿Ya sos alumno?</h2>
+<p>Ingresá con tu mail y reinscribite en un minuto: tus datos ya quedan guardados de un año al otro.</p>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:12px">
+<a class="btn" href="inscripcion.html" style="min-height:56px;font-size:18px">Ingresar</a>
+<a class="btn btn-sec" href="inscripcion.html" style="min-height:56px;font-size:18px">Crear cuenta</a>
+</div>
+</div>
+</div>
+</section>
+</main>
+
+<footer class="pie" id="contacto">
+<div class="damero" aria-hidden="true"></div>
+<div class="wrap columnas">
+<div><h2>Sede</h2>[Dirección de la sede]<br>Lomas de Zamora, Buenos Aires</div>
+<div><h2>Secretaría</h2>[Días y horarios de atención]<br>WhatsApp: [número]</div>
+<div><h2>Seguinos</h2><a href="#contacto">Instagram</a><br><a href="#contacto">Facebook</a></div>
+<div><h2>La Dante</h2><a href="#inicio">Historia y equipo</a><br><a href="#contacto">Política de privacidad</a></div>
+</div>
+<p class="wrap firma">Diseño y desarrollo: Camila Fariña</p>
+</footer>
+
+<script src="../assets/boceto.js"></script>
+<script>
+// Primera pregunta del test
+(function () {
+  var correcta = 'Buongiorno';
+  var botones = document.querySelectorAll('.opcion');
+  var caja = document.getElementById('respuesta');
+  var texto = document.getElementById('respuesta-texto');
+  botones.forEach(function (b) {
+    b.addEventListener('click', function () {
+      botones.forEach(function (o) {
+        o.classList.remove('correcta', 'incorrecta');
+        if (o.textContent === correcta) o.classList.add('correcta');
+      });
+      if (b.textContent !== correcta) b.classList.add('incorrecta');
+      texto.textContent = b.textContent === correcta
+        ? '¡Bien! «Buongiorno» se usa desde la mañana hasta el mediodía.'
+        : 'Casi. A la mañana se dice «Buongiorno». El test sigue con preguntas de a una.';
+      caja.hidden = false;
+    });
+  });
+})();
+
+// Agenda por mes
+(function () {
+  var eventos = [
+    { m: 'dic', dia: '12', sem: 'sáb', cat: 'Institucional', titulo: 'Cierre de año y entrega de certificados', donde: '18 h · Sede' },
+    { m: 'dic', dia: '15', sem: 'mar', cat: 'Cursos', titulo: 'Abren las inscripciones 2027', donde: 'Online, en esta web' },
+    { m: 'ene', dia: '16', sem: 'sáb', cat: 'Cultura', titulo: 'Charla: estudiar y vivir en Italia', donde: '11 h · Virtual' },
+    { m: 'feb', dia: '20', sem: 'sáb', cat: 'Cursos', titulo: 'Test de nivel presencial', donde: '10 a 13 h · Sede' },
+    { m: 'mar', dia: '8', sem: 'lun', cat: 'Cursos', titulo: 'Inicio de clases', donde: 'Presencial y virtual' },
+    { m: 'mar', dia: '27', sem: 'sáb', cat: 'PLIDA', titulo: 'Examen PLIDA', donde: '9 h · Sede' }
+  ];
+  var lista = document.getElementById('eventos');
+  var grupo = document.querySelector('.meses');
+  function mostrar(mes) {
+    lista.innerHTML = '';
+    eventos.filter(function (e) { return e.m === mes; }).forEach(function (e) {
+      var li = document.createElement('li');
+      li.className = 'evento';
+      li.innerHTML = '<div class="fecha"><strong></strong><span></span></div><div style="flex:1 1 auto;min-width:0"><span class="cat"></span><h3></h3><p></p></div>';
+      li.querySelector('.fecha strong').textContent = e.dia;
+      li.querySelector('.fecha span').textContent = e.sem;
+      li.querySelector('.cat').textContent = e.cat;
+      li.querySelector('h3').textContent = e.titulo;
+      li.querySelector('p').textContent = e.donde;
+      lista.appendChild(li);
+    });
+  }
+  grupo.querySelectorAll('button').forEach(function (b) {
+    b.addEventListener('click', function () { marcarElegido(grupo, b); mostrar(b.dataset.mes); });
+  });
+  mostrar('dic');
+})();
+</script>
+</body>
+</html>

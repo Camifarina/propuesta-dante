@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boceto · Inscripción · Dante Lomas</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/estilos.css">
+<style>
+main{padding:48px 0 72px}
+h1{margin:0;font-size:44px;line-height:1.1;font-weight:800}
+.pasos{margin:28px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:10px}
+.pasos li{display:flex;align-items:center;gap:10px;padding:8px 18px 8px 8px;border-radius:999px;background:#fff;color:var(--navy);font-size:16px;font-weight:700}
+.pasos li .num{width:32px;height:32px;border-radius:999px;background:var(--gris-100);display:inline-flex;align-items:center;justify-content:center;font-weight:800}
+.pasos li.hecho .num{background:var(--celeste)}
+.pasos li[aria-current="step"]{background:var(--navy);color:#fff}
+.pasos li[aria-current="step"] .num{background:#fff;color:var(--navy)}
+.cuerpo{margin-top:28px;display:flex;flex-wrap:wrap;gap:28px;align-items:flex-start}
+.panel-paso{flex:999 1 560px;min-width:0;padding:36px;border-radius:32px;background:#fff;border:1px solid var(--gris-200)}
+.panel-paso h2{margin:0;font-size:26px;font-weight:800}
+.panel-paso .sub{margin:6px 0 0;font-size:16px;line-height:1.5;font-weight:600;color:var(--gris-600)}
+.botonera{margin-top:28px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.botonera .btn{min-height:56px;font-size:18px}
+.curso-elegido{margin-top:20px;padding:24px;border-radius:24px;background:var(--celeste-100);display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:center}
+.curso-elegido p{margin:4px 0 0;font-size:17px;font-weight:600;color:var(--negro)}
+.curso-elegido strong{display:block;margin-top:12px;font-size:22px;font-weight:800;color:var(--navy)}
+.ya-alumno{margin-top:24px;padding:20px 24px;border-radius:20px;border:2px dashed var(--celeste)}
+.ya-alumno p{margin:0;font-size:18px;font-weight:700}
+.ya-alumno p + p{margin-top:6px;font-size:16px;line-height:1.5;font-weight:500;color:var(--negro)}
+.formulario{margin-top:24px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.formulario .ancho{grid-column:1/-1}
+.check{display:flex;gap:12px;align-items:center;font-size:16px;font-weight:600;color:var(--negro)}
+.check input{width:22px;height:22px;accent-color:var(--navy)}
+.cuenta{margin:24px 0 0;display:grid;grid-template-columns:minmax(0,1fr) auto;row-gap:12px;font-size:18px;font-weight:600;color:var(--negro)}
+.cuenta dd{margin:0}
+.cuenta .total{padding-top:12px;border-top:1px solid var(--gris-200);font-weight:800;color:var(--navy)}
+.medios{margin-top:12px;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.medio{min-height:64px;padding:10px 18px;border-radius:18px;border:2px solid var(--gris-200);background:#fff;color:var(--navy);font:inherit;font-size:17px;font-weight:800;text-align:left;cursor:pointer}
+.medio.activo{border-color:var(--navy);background:var(--celeste-100)}
+.caja-celeste{margin-top:20px;padding:20px 24px;border-radius:20px;background:var(--celeste-100);font-size:17px;line-height:1.5;font-weight:600;color:var(--negro)}
+.caja-celeste h3{margin:0;font-size:19px;font-weight:800;color:var(--navy)}
+.caja-celeste dl{margin:14px 0 0;display:grid;grid-template-columns:96px minmax(0,1fr);row-gap:8px;column-gap:12px}
+.caja-celeste dt{font-weight:700;color:var(--gris-600)}
+.caja-celeste dd{margin:0;font-weight:700}
+.resumen{flex:1 1 320px;min-width:0;padding:28px;border-radius:32px;background:#fff;border:1px solid var(--gris-200)}
+.resumen h2{margin:0;font-size:20px;font-weight:800}
+.resumen dl{margin:18px 0 0;display:flex;flex-direction:column;gap:14px;font-size:16px;line-height:1.4}
+.resumen dt{font-weight:700;color:var(--gris-600)}
+.resumen dd{margin:2px 0 0;font-weight:600;color:var(--negro)}
+.resumen .nota{margin:20px 0 0;font-size:15px;font-weight:600;color:var(--gris-600)}
+.encabezado .volver{font-size:16px;font-weight:700}
+@media (max-width:760px){
+  h1{font-size:34px}
+  .panel-paso{padding:24px}
+  .formulario{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<div class="aviso-boceto">
+<div class="wrap">
+<span>Boceto de la web nueva · datos de ejemplo</span>
+<nav aria-label="Pantallas del boceto"><a href="../index.html">Volver a la propuesta</a><a href="inicio.html">Inicio</a><a href="cursos.html">Cursos</a><a href="inscripcion.html" aria-current="page">Inscripción</a><a href="panel.html">Panel</a></nav>
+</div>
+</div>
+
+<header class="encabezado">
+<div class="wrap">
+<a class="logo" href="inicio.html"><img src="../assets/logo-dante-lomas.png" alt="Società Dante Alighieri · Lomas de Zamora, ir al inicio" width="141" height="52"></a>
+<a class="volver" href="cursos.html">Volver a los cursos</a>
+</div>
+</header>
+
+<main class="wrap">
+<h1>Inscripción</h1>
+<ol class="pasos" aria-label="Pasos de la inscripción" id="pasos">
+<li><span class="num">1</span>Curso</li>
+<li><span class="num">2</span>Tus datos</li>
+<li><span class="num">3</span>Pago</li>
+<li><span class="num">4</span>Listo</li>
+</ol>
+
+<div class="cuerpo">
+<div class="panel-paso">
+
+<section data-paso="1">
+<h2>Tu curso</h2>
+<div class="curso-elegido">
+<div>
+<div style="display:flex;gap:8px"><span class="etiqueta nivel">A1</span><span class="etiqueta modo" style="background:#fff">Presencial</span></div>
+<strong>Italiano 1</strong>
+<p>Lunes y miércoles, 18 a 20 h · desde el 8 de marzo</p>
+<p style="font-weight:700;color:var(--navy)">Con [Nombre de la profesora]</p>
+</div>
+<a href="cursos.html" style="font-size:16px;font-weight:700">Cambiar curso</a>
+</div>
+<div class="ya-alumno">
+<p>¿Ya cursaste en la Dante?</p>
+<p>Ingresá con tu mail y tus datos se completan solos. <a href="#" style="font-weight:700">Ingresar</a></p>
+</div>
+<div class="botonera" style="justify-content:flex-end"><button type="button" class="btn" data-ir="2">Continuar</button></div>
+</section>
+
+<section data-paso="2" hidden>
+<h2>Tus datos</h2>
+<p class="sub">Los guardamos en tu cuenta para que el año que viene no tengas que cargarlos de nuevo.</p>
+<form class="formulario" onsubmit="return false">
+<label class="campo ancho">Nombre completo<input type="text" autocomplete="name" placeholder="Como figura en tu DNI"></label>
+<label class="campo">DNI<input type="text" inputmode="numeric" placeholder="Sin puntos"></label>
+<label class="campo">Fecha de nacimiento<input type="text" inputmode="numeric" placeholder="dd/mm/aaaa"></label>
+<label class="campo">Celular<input type="tel" autocomplete="tel" placeholder="11 1234 5678"></label>
+<label class="campo">Mail<input type="email" autocomplete="email" placeholder="nombre@mail.com"></label>
+<label class="campo ancho">Celular de un contacto de emergencia<input type="tel" placeholder="11 1234 5678"><span class="ayuda">Un familiar o persona cercana a quien llamar si pasa algo durante la clase.</span></label>
+<label class="campo ancho">Creá una contraseña para tu cuenta<input type="password" autocomplete="new-password" placeholder="Al menos 8 caracteres"></label>
+<label class="check ancho"><input type="checkbox">Leí y acepto la <a href="#" style="font-weight:700">política de privacidad</a></label>
+</form>
+<div class="botonera"><button type="button" class="btn btn-sec" data-ir="1">Volver</button><button type="button" class="btn" data-ir="3">Continuar al pago</button></div>
+</section>
+
+<section data-paso="3" hidden>
+<h2>Pago</h2>
+<p class="sub">Hoy pagás la matrícula y la primera cuota. Las demás cuotas se pagan cada mes.</p>
+<dl class="cuenta">
+<dt>Matrícula</dt><dd>$[monto]</dd>
+<dt>Primera cuota</dt><dd>$[cuota]</dd>
+<dt class="total">Total</dt><dd class="total">$[total]</dd>
+</dl>
+<h3 style="margin:28px 0 0;font-size:18px;font-weight:800">Elegí cómo pagar</h3>
+<div class="medios" role="group" aria-label="Forma de pago" id="medios">
+<button type="button" class="medio activo" aria-pressed="true" data-medio="mp">Mercado Pago</button>
+<button type="button" class="medio" aria-pressed="false" data-medio="tarjeta">Tarjeta de crédito o débito</button>
+<button type="button" class="medio" aria-pressed="false" data-medio="transferencia">Transferencia bancaria</button>
+</div>
+<div id="pago-online"><p class="caja-celeste" id="texto-online"></p></div>
+<div id="pago-transferencia" hidden>
+<div class="caja-celeste">
+<h3>Datos para transferir</h3>
+<dl>
+<dt>Titular</dt><dd>[Titular de la cuenta]</dd>
+<dt>CUIT</dt><dd>[CUIT]</dd>
+<dt>Banco</dt><dd>[Banco]</dd>
+<dt>CBU</dt><dd>[CBU]</dd>
+<dt>Alias</dt><dd>[Alias]</dd>
+</dl>
+</div>
+<p style="margin:16px 0 0;font-size:17px;line-height:1.5;font-weight:600;color:var(--negro)">Después de transferir, mandá el comprobante a <a href="mailto:administracion@dantelz.net.ar" style="font-weight:800">administracion@dantelz.net.ar</a> con tu nombre completo y el curso. Tu lugar se confirma cuando administración lo recibe.</p>
+</div>
+<div class="botonera"><button type="button" class="btn btn-sec" data-ir="2">Volver</button><button type="button" class="btn" data-ir="4" id="boton-pagar">Pagar $[total] con Mercado Pago</button></div>
+</section>
+
+<section data-paso="4" hidden>
+<span class="pastilla" id="fin-etiqueta">Inscripción confirmada</span>
+<h2 style="margin:18px 0 0;font-size:34px;line-height:1.15" id="fin-titulo">Ya estás inscripto en Italiano 1</h2>
+<p style="margin:12px 0 0;font-size:18px;line-height:1.5;font-weight:500;color:var(--negro)" id="fin-texto"></p>
+<p style="margin:12px 0 0;font-size:18px;line-height:1.5;font-weight:500;color:var(--negro)">La primera clase es el lunes 8 de marzo a las 18 h en la sede.</p>
+<div class="botonera" style="justify-content:flex-start"><a class="btn" href="inicio.html">Ir a mi cuenta</a><button type="button" class="btn btn-sec" data-ir="1">Ver el boceto de nuevo</button></div>
+</section>
+
+</div>
+
+<aside class="resumen" aria-label="Resumen">
+<h2>Resumen</h2>
+<dl>
+<div><dt>Curso</dt><dd style="font-weight:700">Italiano 1 (A1)</dd></div>
+<div><dt>Profesora</dt><dd>[Nombre de la profesora]</dd></div>
+<div><dt>Modalidad</dt><dd>Presencial, en la sede</dd></div>
+<div><dt>Días</dt><dd>Lunes y miércoles, 18 a 20 h</dd></div>
+<div><dt>Fechas</dt><dd>8 de marzo al 29 de noviembre</dd></div>
+<div><dt>Cuota</dt><dd>$[cuota] por mes · 9 cuotas</dd></div>
+<div><dt>Matrícula</dt><dd>$[monto]</dd></div>
+</dl>
+<p class="nota">Datos de ejemplo.</p>
+</aside>
+</div>
+</main>
+
+<script src="../assets/boceto.js"></script>
+<script>
+(function () {
+  var medio = 'mp';
+  var pasos = document.querySelectorAll('#pasos li');
+  var secciones = document.querySelectorAll('[data-paso]');
+  function ir(n) {
+    secciones.forEach(function (s) { s.hidden = Number(s.dataset.paso) !== n; });
+    pasos.forEach(function (li, i) {
+      var num = i + 1;
+      if (num === n) li.setAttribute('aria-current', 'step'); else li.removeAttribute('aria-current');
+      li.classList.toggle('hecho', num < n);
+    });
+    if (n === 4) cierre();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+  document.querySelectorAll('[data-ir]').forEach(function (b) {
+    b.addEventListener('click', function () { ir(Number(b.dataset.ir)); });
+  });
+  var grupo = document.getElementById('medios');
+  var textoOnline = document.getElementById('texto-online');
+  function actualizarMedio() {
+    var transf = medio === 'transferencia';
+    document.getElementById('pago-transferencia').hidden = !transf;
+    document.getElementById('pago-online').hidden = transf;
+    textoOnline.textContent = medio === 'mp'
+      ? 'Te llevamos a Mercado Pago para que pagues con tu cuenta. Al terminar volvés a esta página.'
+      : 'Pagás con tarjeta de crédito o débito en la página segura de Mercado Pago. La Dante no guarda los datos de tu tarjeta.';
+    document.getElementById('boton-pagar').textContent = transf ? 'Confirmar inscripción' : (medio === 'mp' ? 'Pagar $[total] con Mercado Pago' : 'Pagar $[total] con tarjeta');
+  }
+  grupo.querySelectorAll('button').forEach(function (b) {
+    b.addEventListener('click', function () { marcarElegido(grupo, b); medio = b.dataset.medio; actualizarMedio(); });
+  });
+  function cierre() {
+    var transf = medio === 'transferencia';
+    document.getElementById('fin-etiqueta').textContent = transf ? 'Inscripción recibida · pago pendiente' : 'Inscripción confirmada';
+    document.getElementById('fin-titulo').textContent = transf ? 'Te guardamos un lugar en Italiano 1' : 'Ya estás inscripto en Italiano 1';
+    document.getElementById('fin-texto').textContent = transf
+      ? 'Para confirmarlo, transferí $[total] y mandá el comprobante a administracion@dantelz.net.ar dentro de [plazo]. Cuando administración lo reciba, te llega un mail con la confirmación.'
+      : 'Recibimos tu pago. Te mandamos el comprobante y los datos del curso a tu mail.';
+  }
+  actualizarMedio();
+  ir(1);
+})();
+</script>
+</body>
+</html>

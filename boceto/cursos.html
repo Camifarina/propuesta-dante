@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boceto · Cursos · Dante Lomas</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/estilos.css">
+<style>
+.intro{padding:56px 0 0}
+.intro h1{margin:0;font-size:52px;line-height:1.08;font-weight:800;letter-spacing:-.01em}
+.intro p{margin:18px 0 0;max-width:680px;font-size:20px;line-height:1.5;font-weight:500;color:var(--negro)}
+.aviso-test{margin-top:28px;padding:20px 28px;border-radius:24px;background:var(--celeste-100);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}
+.aviso-test p{margin:0;font-size:18px;font-weight:700;color:var(--navy)}
+.aviso-test .btn{min-height:48px;font-size:16px}
+.filtros{padding:40px 0 0;display:flex;flex-direction:column;gap:18px}
+.fila-filtro{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.fila-filtro > span{font-size:16px;font-weight:800;min-width:96px}
+.fila-filtro .chip{min-width:56px}
+.conteo{margin:6px 0 0;font-size:16px;font-weight:600;color:var(--gris-600)}
+.listado{padding:24px 0 64px}
+.curso{padding:28px;display:flex;flex-direction:column;gap:16px}
+.curso h2{margin:0;font-size:26px;line-height:1.2;font-weight:800}
+.curso dl{margin:0;display:grid;grid-template-columns:96px minmax(0,1fr);row-gap:8px;column-gap:12px;font-size:16px;line-height:1.4}
+.curso dt{font-weight:700;color:var(--gris-600)}
+.curso dd{margin:0;font-weight:600;color:var(--negro)}
+.curso dd.prof{font-weight:700;color:var(--navy)}
+.curso .precio{padding-top:14px;border-top:1px solid var(--gris-200)}
+.curso .precio p{margin:0;font-size:24px;font-weight:800}
+.curso .precio p span{font-size:16px;font-weight:600}
+.curso .precio small{display:block;margin-top:4px;font-size:15px;font-weight:600;color:var(--gris-600)}
+.curso .mas{padding:18px 20px;border-radius:20px;background:var(--crema);font-size:16px;line-height:1.5;font-weight:500;color:var(--negro)}
+.curso .mas p{margin:0}
+.curso .mas p + p{margin-top:10px}
+.curso .acciones{display:flex;flex-wrap:wrap;gap:10px}
+.curso .acciones .btn{min-height:48px;font-size:16px;padding:0 22px}
+.vacio{padding:40px;border-radius:32px;background:#fff;border:1px solid var(--gris-200)}
+.vacio h2{margin:0;font-size:24px;font-weight:800}
+.vacio p{margin:10px 0 0;font-size:18px;line-height:1.5;font-weight:500;color:var(--negro)}
+.preguntas{background:#fff;border-top:1px solid var(--gris-200)}
+.preguntas .wrap{padding-top:56px;padding-bottom:56px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:32px}
+.preguntas h2{margin:0;font-size:20px;font-weight:800}
+.preguntas p{margin:8px 0 0;font-size:17px;line-height:1.5;font-weight:500;color:var(--negro)}
+@media (max-width:760px){.intro{padding-top:40px}.intro h1{font-size:36px}.intro p{font-size:18px}}
+</style>
+</head>
+<body>
+
+<div class="aviso-boceto">
+<div class="wrap">
+<span>Boceto de la web nueva · datos de ejemplo</span>
+<nav aria-label="Pantallas del boceto"><a href="../index.html">Volver a la propuesta</a><a href="inicio.html">Inicio</a><a href="cursos.html" aria-current="page">Cursos</a><a href="inscripcion.html">Inscripción</a><a href="panel.html">Panel</a></nav>
+</div>
+</div>
+
+<header class="encabezado">
+<div class="wrap">
+<a class="logo" href="inicio.html"><img src="../assets/logo-dante-lomas.png" alt="Società Dante Alighieri · Lomas de Zamora, ir al inicio" width="141" height="52"></a>
+<button type="button" class="hamburguesa" aria-expanded="false" aria-controls="menu-principal"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg><span class="hamburguesa-texto">Menú</span></button>
+<nav id="menu-principal" class="menu" aria-label="Menú principal">
+<a href="inicio.html">La Dante</a>
+<a href="cursos.html" aria-current="page">Cursos</a>
+<a href="inicio.html#test">Test de nivel</a>
+<a href="inicio.html#certificacion">Certificación</a>
+<a href="inicio.html#agenda">Agenda</a>
+<a href="inicio.html#contacto">Contacto</a>
+<a class="btn" href="inscripcion.html">Ingresar / Inscribirme</a>
+</nav>
+</div>
+</header>
+
+<main>
+<section class="wrap intro">
+<h1>Cursos de italiano para adultos</h1>
+<p>Elegí tu nivel y si querés cursar en la sede o desde tu casa. La inscripción se hace online y pagás con Mercado Pago, tarjeta o transferencia.</p>
+<div class="aviso-test">
+<p>¿No sabés en qué nivel empezar? Hacé el test gratis y te sugerimos un curso.</p>
+<a class="btn" href="inicio.html#test">Hacer el test de nivel</a>
+</div>
+</section>
+
+<section class="wrap filtros" aria-label="Filtros">
+<div class="fila-filtro" role="group" aria-label="Nivel" id="f-nivel">
+<span>Nivel</span>
+<button type="button" class="chip activo" aria-pressed="true" data-v="Todos">Todos</button>
+<button type="button" class="chip" aria-pressed="false" data-v="A1">A1</button>
+<button type="button" class="chip" aria-pressed="false" data-v="A2">A2</button>
+<button type="button" class="chip" aria-pressed="false" data-v="B1">B1</button>
+<button type="button" class="chip" aria-pressed="false" data-v="B2">B2</button>
+<button type="button" class="chip" aria-pressed="false" data-v="C1">C1</button>
+<button type="button" class="chip" aria-pressed="false" data-v="C2">C2</button>
+</div>
+<div class="fila-filtro" role="group" aria-label="Modalidad" id="f-modo">
+<span>Modalidad</span>
+<button type="button" class="chip activo" aria-pressed="true" data-v="Todas">Todas</button>
+<button type="button" class="chip" aria-pressed="false" data-v="Presencial">Presencial</button>
+<button type="button" class="chip" aria-pressed="false" data-v="Virtual">Virtual</button>
+</div>
+<p class="conteo" role="status" id="conteo"></p>
+</section>
+
+<section class="wrap listado">
+<div class="vacio" id="vacio" hidden>
+<h2>No hay cursos con esos filtros</h2>
+<p>Probá con otra modalidad o escribinos por WhatsApp y te avisamos cuando abra un grupo.</p>
+</div>
+<div class="grilla-tarjetas" id="cursos"></div>
+</section>
+
+<section class="preguntas">
+<div class="wrap">
+<div><h2>¿Cómo pago?</h2><p>Al inscribirte elegís Mercado Pago, tarjeta de crédito o débito, o transferencia bancaria. Si transferís, mandás el comprobante a administracion@dantelz.net.ar. Las cuotas siguientes se pagan cada mes.</p></div>
+<div><h2>¿Qué pasa si ya empezó el curso?</h2><p>[Completar con la regla de la Dante para sumarse a un curso en marcha.]</p></div>
+<div><h2>¿Ya fui alumno?</h2><p>Ingresá con tu mail y tus datos se completan solos al inscribirte.</p></div>
+</div>
+</section>
+</main>
+
+<footer class="pie">
+<div class="damero" aria-hidden="true"></div>
+<div class="wrap" style="padding-top:28px;padding-bottom:28px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;font-size:16px;font-weight:600;color:var(--negro)">
+<span>[Dirección de la sede] · Lomas de Zamora · WhatsApp: [número]</span>
+<span style="color:var(--gris-600)">Diseño y desarrollo: Camila Fariña</span>
+</div>
+</footer>
+
+<script src="../assets/boceto.js"></script>
+<script>
+(function () {
+  var P = '[Nombre de la profesora]';
+  var cursos = [
+    { id: 'a1p', nombre: 'Italiano 1', nivel: 'A1', modo: 'Presencial', dias: 'Lunes y miércoles, 18 a 20 h', fechas: '8 de marzo al 29 de noviembre', dura: 'Anual · 4 h por semana', cuotas: '9 cuotas', info: 'Para empezar de cero: saludos, presentarte, pedir en un bar y hablar de tu rutina.', req: 'no hace falta saber italiano.' },
+    { id: 'a1v', nombre: 'Italiano 1', nivel: 'A1', modo: 'Virtual', dias: 'Martes y jueves, 19 a 21 h', fechas: '9 de marzo al 30 de noviembre', dura: 'Anual · 4 h por semana', cuotas: '9 cuotas', info: 'El mismo programa que el presencial, con clases en vivo por videollamada.', req: 'no hace falta saber italiano.' },
+    { id: 'a2p', nombre: 'Italiano 2', nivel: 'A2', modo: 'Presencial', dias: 'Sábados, 9 a 13 h', fechas: '13 de marzo al 27 de noviembre', dura: 'Anual · 4 h por semana', cuotas: '9 cuotas', info: 'Contar experiencias en pasado, hacer planes y resolver situaciones de viaje.', req: 'haber aprobado A1 o hacer el test de nivel.' },
+    { id: 'b1v', nombre: 'Italiano 3', nivel: 'B1', modo: 'Virtual', dias: 'Lunes y miércoles, 19 a 21 h', fechas: '8 de marzo al 29 de noviembre', dura: 'Anual · 4 h por semana', cuotas: '9 cuotas', info: 'Opinar, argumentar y entender textos y audios de la vida cotidiana.', req: 'haber aprobado A2 o hacer el test de nivel.' },
+    { id: 'pl1', nombre: 'Preparación PLIDA B1', nivel: 'B1', modo: 'Presencial', dias: 'Sábados, 10 a 13 h', fechas: '13 de marzo al 26 de junio', dura: 'Cuatrimestral · 3 h por semana', cuotas: '4 cuotas', info: 'Práctica de las cuatro partes del examen PLIDA con simulacros corregidos.', req: 'tener nivel B1 o hacer el test de nivel.' },
+    { id: 'b2p', nombre: 'Italiano 4', nivel: 'B2', modo: 'Presencial', dias: 'Martes y jueves, 18 a 20 h', fechas: '9 de marzo al 30 de noviembre', dura: 'Anual · 4 h por semana', cuotas: '9 cuotas', info: 'Conversación fluida, prensa, cine y literatura contemporánea.', req: 'haber aprobado B1 o hacer el test de nivel.' },
+    { id: 'c1v', nombre: 'Conversación avanzada', nivel: 'C1', modo: 'Virtual', dias: 'Viernes, 18 a 20 h', fechas: '12 de marzo al 25 de junio', dura: 'Cuatrimestral · 2 h por semana', cuotas: '4 cuotas', info: 'Debates sobre actualidad italiana para pulir la expresión oral.', req: 'tener nivel C1 o hacer el test de nivel.' }
+  ];
+  var estado = { nivel: 'Todos', modo: 'Todas', abierto: 'pl1' };
+  var cont = document.getElementById('cursos');
+  var vacio = document.getElementById('vacio');
+  var conteo = document.getElementById('conteo');
+
+  function el(tag, attrs, texto) {
+    var e = document.createElement(tag);
+    if (attrs) Object.keys(attrs).forEach(function (k) { e.setAttribute(k, attrs[k]); });
+    if (texto != null) e.textContent = texto;
+    return e;
+  }
+
+  function dibujar() {
+    var lista = cursos.filter(function (c) {
+      return (estado.nivel === 'Todos' || c.nivel === estado.nivel) && (estado.modo === 'Todas' || c.modo === estado.modo);
+    });
+    cont.innerHTML = '';
+    lista.forEach(function (c) {
+      var abierto = estado.abierto === c.id;
+      var art = el('article', { class: 'tarjeta curso' });
+      var etq = el('div', { style: 'display:flex;gap:8px;flex-wrap:wrap' });
+      etq.appendChild(el('span', { class: 'etiqueta nivel' }, c.nivel));
+      etq.appendChild(el('span', { class: 'etiqueta modo' }, c.modo));
+      art.appendChild(etq);
+      art.appendChild(el('h2', null, c.nombre));
+      var dl = el('dl');
+      [['Profesora', P, 'prof'], ['Días', c.dias], ['Fechas', c.fechas], ['Duración', c.dura]].forEach(function (f) {
+        dl.appendChild(el('dt', null, f[0]));
+        dl.appendChild(el('dd', f[2] ? { class: f[2] } : null, f[1]));
+      });
+      art.appendChild(dl);
+      var precio = el('div', { class: 'precio' });
+      var p = el('p', null, '$[cuota] ');
+      p.appendChild(el('span', null, 'por mes'));
+      precio.appendChild(p);
+      precio.appendChild(el('small', null, c.cuotas + ' · Matrícula $[monto]'));
+      art.appendChild(precio);
+      if (abierto) {
+        var mas = el('div', { class: 'mas' });
+        mas.appendChild(el('p', null, c.info));
+        var req = el('p');
+        req.appendChild(el('strong', null, 'Para anotarte: '));
+        req.appendChild(document.createTextNode(c.req));
+        mas.appendChild(req);
+        art.appendChild(mas);
+      }
+      var acc = el('div', { class: 'acciones' });
+      acc.appendChild(el('a', { class: 'btn', href: 'inscripcion.html' }, 'Inscribirme'));
+      var tog = el('button', { type: 'button', class: 'btn btn-sec', 'aria-expanded': abierto ? 'true' : 'false' }, abierto ? 'Menos información' : 'Más información');
+      tog.addEventListener('click', function () { estado.abierto = abierto ? null : c.id; dibujar(); });
+      acc.appendChild(tog);
+      art.appendChild(acc);
+      cont.appendChild(art);
+    });
+    vacio.hidden = lista.length !== 0;
+    conteo.textContent = (lista.length === 1 ? '1 curso' : lista.length + ' cursos') + ' · Días, horarios y fechas de ejemplo';
+  }
+
+  [['f-nivel', 'nivel'], ['f-modo', 'modo']].forEach(function (par) {
+    var grupo = document.getElementById(par[0]);
+    grupo.querySelectorAll('button').forEach(function (b) {
+      b.addEventListener('click', function () { marcarElegido(grupo, b); estado[par[1]] = b.dataset.v; dibujar(); });
+    });
+  });
+  dibujar();
+})();
+</script>
+</body>
+</html>
