@@ -3,188 +3,186 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Propuesta web · Dante Alighieri de Lomas de Zamora</title>
+<title>Propuesta web · Instituto Dante Alighieri de Lomas de Zamora</title>
 <meta name="description" content="Propuesta de diseño y programación de la nueva web del Instituto Dante Alighieri de Lomas de Zamora, por Camila Fariña.">
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/estilos.css">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
 <style>
-.prop-hero{padding:72px 0 56px}
-.prop-hero h1{margin:24px 0 0;font-size:56px;line-height:1.06;font-weight:800;letter-spacing:-.01em;max-width:900px}
-.prop-hero p{margin:24px 0 0;max-width:680px;font-size:21px;line-height:1.5;font-weight:500;color:var(--negro)}
-.prop-hero .acciones{margin-top:32px;display:flex;flex-wrap:wrap;gap:14px}
-.prop-hero .meta{margin-top:28px;font-size:15px;font-weight:600;color:var(--gris-600)}
-.indice{background:#fff;border-top:1px solid var(--gris-200);border-bottom:1px solid var(--gris-200)}
-.indice ol{list-style:none;margin:0;padding:16px 0;display:flex;flex-wrap:wrap;gap:8px 22px;font-size:15px;font-weight:700}
-.indice a{text-decoration:none}
+:root{--tinta:#1d1d1f;--gris:#5b5d63;--linea:#d9d6cf;--fondo:#e7e4de;--acento:#22406a}
+*{box-sizing:border-box}
+html{background:var(--fondo)}
+body{margin:0;color:var(--tinta);font-family:'Source Serif 4',Georgia,serif;font-size:18px;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:var(--acento)}
+a:focus-visible{outline:2px solid var(--acento);outline-offset:3px}
+.hoja{max-width:860px;margin:48px auto;padding:72px 88px 64px;background:#fff;border:1px solid var(--linea);box-shadow:0 1px 2px rgba(0,0,0,.06),0 12px 32px rgba(0,0,0,.06)}
+.membrete{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-bottom:20px;border-bottom:1px solid var(--tinta)}
+.membrete img{display:block;height:40px;width:auto}
+.membrete span{font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:13px;font-weight:500;color:var(--gris);letter-spacing:.02em}
+.sobretitulo{margin:48px 0 0;font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:14px;font-weight:600;color:var(--acento)}
+h1{margin:8px 0 0;font-size:38px;line-height:1.2;font-weight:600;letter-spacing:-.005em}
+.datos{margin:28px 0 0;display:grid;grid-template-columns:140px minmax(0,1fr);row-gap:6px;font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:15px}
+.datos dt{color:var(--gris)}
+.datos dd{margin:0;font-weight:500}
+.anexo{margin:36px 0 0;padding:20px 24px;border:1px solid var(--tinta);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}
+.anexo p{margin:0;max-width:520px;font-size:16px;line-height:1.55}
+.anexo strong{font-family:'IBM Plex Sans',system-ui,sans-serif;font-weight:600}
+.boton{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;background:var(--tinta);color:#fff;font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:15px;font-weight:600;text-decoration:none}
+.boton:hover{background:var(--acento);color:#fff}
+.indice{margin:40px 0 0;padding:20px 0;border-top:1px solid var(--linea);border-bottom:1px solid var(--linea)}
+.indice h2{margin:0;font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:14px;font-weight:600;color:var(--gris)}
+.indice ol{margin:10px 0 0;padding-left:22px;columns:2;column-gap:40px;font-size:16px;line-height:1.8}
+.indice a{color:var(--tinta);text-decoration:none}
 .indice a:hover{text-decoration:underline}
-section.bloque{padding:64px 0;border-bottom:1px solid var(--gris-200)}
-section.bloque:nth-of-type(even){background:#fff}
-.bloque h2{margin:0;font-size:36px;line-height:1.15;font-weight:800}
-.bloque h3{margin:36px 0 0;font-size:22px;font-weight:800}
-.bloque .lead{margin:16px 0 0;max-width:760px;font-size:19px;line-height:1.55;font-weight:500;color:var(--negro)}
-.bloque ul,.bloque ol.lista{margin:16px 0 0;padding-left:22px;max-width:820px;font-size:17px;line-height:1.6;font-weight:500;color:var(--negro)}
-.bloque li{margin:8px 0}
-.bloque li strong{color:var(--navy);font-weight:700}
-.bloque p.nota{max-width:820px;margin:16px 0 0;font-size:16px;line-height:1.55;font-weight:500;color:var(--negro)}
-.mapa{margin-top:32px;display:flex;flex-direction:column;align-items:center;gap:0}
-.mapa .raiz{padding:16px 40px;border-radius:20px;border:2px solid var(--navy);background:#fff;text-align:center}
-.mapa .raiz strong{display:block;font-size:20px;font-weight:800}
-.mapa .raiz span{font-size:15px;font-weight:600;color:var(--gris-600)}
-.mapa .linea{width:2px;height:28px;background:var(--navy)}
-.mapa .grupos{width:100%;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));gap:24px}
-.grupo{border-radius:28px;padding:24px;border:1px solid var(--gris-200);background:#fff}
-.grupo.datos{background:var(--celeste-100);border:2px solid var(--navy)}
-.grupo h3{margin:0 0 16px;font-size:18px}
-.grupo .secciones{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
-.seccion{padding:16px;border-radius:18px;background:#fff;border:1px solid var(--gris-200)}
-.seccion strong{display:block;font-size:17px;font-weight:800}
-.seccion code{font-family:inherit;font-size:13px;font-weight:600;color:var(--gris-600)}
-.seccion span{display:block;margin-top:6px;font-size:14px;font-weight:600;color:var(--negro)}
-.pantallas{margin-top:28px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:20px}
-.pantalla{display:flex;flex-direction:column;gap:10px;padding:24px;border-radius:28px;background:#fff;border:1px solid var(--gris-200);text-decoration:none;color:var(--navy)}
-.pantalla:hover{border-color:var(--navy);color:var(--navy)}
-.pantalla strong{font-size:20px;font-weight:800}
-.pantalla span{font-size:15px;line-height:1.5;font-weight:500;color:var(--negro)}
-.pantalla em{font-style:normal;font-size:15px;font-weight:700;text-decoration:underline;text-underline-offset:4px}
-.etapas{margin-top:32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:16px;list-style:none;padding:0}
-.etapa{padding:22px;border-radius:24px;background:#fff;border:1px solid var(--gris-200)}
-.etapa.destacada{background:var(--celeste-100);border:2px solid var(--navy)}
-.etapa strong{display:block;font-size:19px;font-weight:800}
-.etapa .cuando{display:block;margin-top:4px;font-size:15px;font-weight:700;color:var(--gris-600)}
-.etapa p{margin:10px 0 0;font-size:16px;line-height:1.5;font-weight:500;color:var(--negro)}
-.etapa .hito{display:inline-block;margin-top:12px;padding:4px 12px;border-radius:999px;background:var(--amarillo);color:var(--negro);font-size:13px;font-weight:800}
-.tabla-wrap{margin-top:24px;overflow-x:auto;border-radius:20px;border:1px solid var(--gris-200);background:#fff}
-table{width:100%;min-width:680px;border-collapse:collapse;font-size:16px;color:var(--negro)}
-th{text-align:left;padding:14px 16px;font-size:14px;font-weight:700;color:var(--gris-600);border-bottom:1px solid var(--gris-200)}
-td{padding:14px 16px;border-bottom:1px solid var(--gris-100);font-weight:500;vertical-align:top}
-td:first-child{font-weight:700;color:var(--navy)}
-td.monto{font-weight:800;color:var(--navy);white-space:nowrap}
-.pendientes{list-style:none;padding-left:0 !important}
-.pendientes li{position:relative;padding-left:34px}
-.pendientes li::before{content:"";position:absolute;left:0;top:4px;width:18px;height:18px;border:2px solid var(--navy);border-radius:5px}
-.contacto{margin-top:20px;display:flex;flex-wrap:wrap;gap:12px}
+section{margin-top:48px}
+h2.titulo{margin:0;font-size:25px;line-height:1.3;font-weight:600}
+h2.titulo .num{font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:18px;font-weight:500;color:var(--gris);margin-right:10px}
+h3{margin:28px 0 0;font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:16px;font-weight:600}
+p{margin:12px 0 0}
+ul,ol.lista{margin:12px 0 0;padding-left:24px}
+li{margin:6px 0}
+li strong{font-weight:600}
+.cuadro{margin:20px 0 0;padding:20px;border:1px solid var(--linea);font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:14px;line-height:1.45}
+.cuadro .raiz{text-align:center;padding:10px;border:1px solid var(--tinta);max-width:220px;margin:0 auto}
+.cuadro .raiz strong{display:block;font-size:15px}
+.cuadro .raiz span,.cuadro .item span{color:var(--gris)}
+.cuadro .bajada{width:1px;height:18px;background:var(--tinta);margin:0 auto}
+.cuadro .grupos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:16px}
+.cuadro .grupo{padding:14px;border:1px solid var(--tinta)}
+.cuadro .grupo.datos-b{background:#f2f4f7}
+.cuadro .grupo h4{margin:0 0 10px;font-size:13px;font-weight:600}
+.cuadro .items{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px}
+.cuadro .item{padding:8px 10px;border:1px solid var(--linea);background:#fff}
+.cuadro .item strong{display:block;font-size:14px;font-weight:600}
+.cuadro .item span{display:block;font-size:12.5px}
+.cuadro .leyenda{margin:12px 0 0;font-size:13px;color:var(--gris)}
+.cronograma{width:100%;min-width:560px;border-collapse:collapse;font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:14.5px;line-height:1.45}
+.cronograma th,.cronograma td,table.costos th,table.costos td{padding:10px 12px;border-bottom:1px solid var(--linea);text-align:left;vertical-align:top}
+.cronograma th,table.costos th{font-size:13px;font-weight:600;color:var(--gris);border-bottom:1px solid var(--tinta)}
+.cronograma td:first-child,table.costos td:first-child{font-weight:600}
+.tabla{margin:20px 0 0;overflow-x:auto}
+table.costos{width:100%;min-width:620px;border-collapse:collapse;font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:14.5px;line-height:1.45}
+table.costos td.monto{font-weight:600;white-space:nowrap}
+.nota{font-size:16px}
+.pie{margin-top:56px;padding-top:16px;border-top:1px solid var(--tinta);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:13px;color:var(--gris)}
 @media (max-width:760px){
-  .prop-hero{padding:48px 0 40px}
-  .prop-hero h1{font-size:36px}
-  .prop-hero p{font-size:18px}
-  .bloque h2{font-size:28px}
-  section.bloque{padding:48px 0}
+  body{font-size:17px}
+  .hoja{margin:0;padding:32px 22px 40px;border:0;box-shadow:none}
+  h1{font-size:30px}
+  .datos{grid-template-columns:110px minmax(0,1fr)}
+  .indice ol{columns:1}
+}
+@media print{
+  html{background:#fff}
+  .hoja{margin:0;padding:0;border:0;box-shadow:none;max-width:none}
+  .anexo .boton{display:none}
+  section{break-inside:avoid-page}
+  a{color:var(--tinta)}
 }
 </style>
 </head>
 <body>
+<article class="hoja">
 
-<header class="encabezado">
-<div class="wrap">
-<a class="logo" href="index.html"><img src="assets/logo-dante-lomas.png" alt="Società Dante Alighieri · Lomas de Zamora" width="141" height="52"></a>
-<a class="btn" href="boceto/inicio.html">Ver el boceto navegable</a>
-</div>
+<header class="membrete">
+<img src="assets/logo-dante-lomas.png" alt="Società Dante Alighieri · Lomas de Zamora" width="108" height="40">
+<span>Propuesta · Diciembre de 2026</span>
 </header>
 
-<main>
-<section class="prop-hero">
-<div class="wrap">
-<span class="pastilla">Propuesta · ciclo lectivo 2027</span>
-<h1>Una web nueva para la <span class="resaltado">Dante</span> Lomas</h1>
-<p>Propongo diseñar y programar la nueva web del Instituto Dante Alighieri de Lomas de Zamora durante el verano, para que esté en línea antes de las inscripciones del ciclo lectivo 2027.</p>
-<div class="acciones">
-<a class="btn" href="boceto/inicio.html">Ver el boceto navegable</a>
-<a class="btn btn-sec" href="#resumen">Leer la propuesta</a>
-</div>
-<p class="meta">Camila Fariña · diciembre de 2026</p>
-</div>
-</section>
+<p class="sobretitulo">Propuesta de diseño y programación web</p>
+<h1>Nueva web del Instituto Dante Alighieri de Lomas de Zamora</h1>
 
-<nav class="indice" aria-label="Secciones de la propuesta">
-<div class="wrap">
+<dl class="datos">
+<dt>Para</dt><dd>Dirección del Instituto Dante Alighieri de Lomas de Zamora</dd>
+<dt>Preparada por</dt><dd>Camila Fariña</dd>
+<dt>Fecha</dt><dd>Diciembre de 2026</dd>
+</dl>
+
+<aside class="anexo" aria-label="Boceto navegable">
+<p><strong>Anexo: boceto navegable.</strong> Las pantallas principales de la web propuesta, con la identidad de la Dante y botones que funcionan. Los datos son de ejemplo.</p>
+<a class="boton" href="boceto/inicio.html">Abrir el boceto</a>
+</aside>
+
+<nav class="indice" aria-label="Índice">
+<h2>Índice</h2>
 <ol>
 <li><a href="#resumen">Resumen</a></li>
 <li><a href="#situacion">Situación actual</a></li>
 <li><a href="#objetivos">Objetivos</a></li>
 <li><a href="#mapa">Mapa del sitio</a></li>
-<li><a href="#funcionalidades">Funcionalidades</a></li>
-<li><a href="#boceto">Boceto</a></li>
+<li><a href="#funcionalidades">Funcionalidades clave</a></li>
+<li><a href="#boceto">Boceto navegable</a></li>
 <li><a href="#diseno">Diseño</a></li>
-<li><a href="#tecnologia">Tecnología</a></li>
-<li><a href="#calendario">Calendario</a></li>
-<li><a href="#inversion">Inversión</a></li>
+<li><a href="#tecnologia">Tecnología, dominios y datos personales</a></li>
+<li><a href="#calendario">Etapas y calendario</a></li>
+<li><a href="#inversion">Inversión y mantenimiento</a></li>
 </ol>
-</div>
 </nav>
 
-<section class="bloque" id="resumen">
-<div class="wrap">
-<h2>Resumen</h2>
-<p class="lead">La web reúne en un solo lugar la información de la institución y sus cursos para adultos, presenciales y virtuales, suma un test de nivel online y gratuito y, en una segunda etapa, la inscripción online a los cursos, con un área de alumnos para reinscribirse sin volver a cargar todos los datos cada año.</p>
-</div>
+<section id="resumen">
+<h2 class="titulo"><span class="num">1</span>Resumen</h2>
+<p>Propongo diseñar y programar la nueva web del Instituto Dante Alighieri de Lomas de Zamora durante el verano, para que esté en línea antes de las inscripciones del ciclo lectivo 2027.</p>
+<p>La web reúne en un solo lugar la información de la institución y sus cursos para adultos, presenciales y virtuales, suma un test de nivel online y gratuito y, en una segunda etapa, la inscripción online a los cursos, con un área de alumnos para reinscribirse sin volver a cargar todos los datos cada año.</p>
 </section>
 
-<section class="bloque" id="situacion">
-<div class="wrap">
-<h2>Situación actual</h2>
-<p class="lead">Hoy la Dante Lomas no tiene una web que acompañe su trabajo en redes ni que simplifique la inscripción.</p>
+<section id="situacion">
+<h2 class="titulo"><span class="num">2</span>Situación actual</h2>
+<p>Hoy la Dante Lomas no tiene una web que acompañe su trabajo en redes ni que simplifique la inscripción.</p>
 <ul>
 <li><strong>Web actual:</strong> dantelz.org.ar tiene una web hecha con SitioSimple de DonWeb, con la historia, los cursos, el contacto y un formulario de registro. dantelz.com.ar no muestra ninguna web y dantelz.net.ar se usa para el mail de administración.</li>
 <li><strong>Inscripción repetitiva:</strong> cada año se piden muchos datos, varios innecesarios, incluso a alumnos que cursan hace años.</li>
 <li><strong>Sin orientación de nivel:</strong> quien quiere empezar no tiene forma de saber, antes de inscribirse, en qué nivel debería cursar.</li>
 <li><strong>Información dispersa:</strong> cursos, horarios y novedades viven en Instagram, Facebook y mensajes, sin un lugar de referencia.</li>
 </ul>
-</div>
 </section>
 
-<section class="bloque" id="objetivos">
-<div class="wrap">
-<h2>Objetivos</h2>
-<p class="lead">La web tiene cuatro objetivos, en este orden de prioridad:</p>
+<section id="objetivos">
+<h2 class="titulo"><span class="num">3</span>Objetivos</h2>
+<p>La web tiene cuatro objetivos, en este orden de prioridad:</p>
 <ol class="lista">
 <li><strong>Que los interesados encuentren todo en un solo lugar:</strong> cursos con su profesora, niveles, horarios, agenda de eventos, certificación, sede y contacto.</li>
 <li><strong>Orientar a los alumnos nuevos</strong> con un test de nivel online, gratuito y de pocos minutos, que les indique en qué curso empezar.</li>
 <li><strong>Simplificar la inscripción:</strong> los alumnos se inscriben online, se registran una vez y los años siguientes solo confirman sus datos.</li>
 <li><strong>Reducir trabajo administrativo:</strong> la secretaría ve las inscripciones ordenadas y las exporta, y carga los cursos y la agenda desde un panel, sin pasar planillas a mano.</li>
 </ol>
-</div>
 </section>
 
-<section class="bloque" id="mapa">
-<div class="wrap">
-<h2>Mapa del sitio</h2>
-<p class="lead">La web se organiza en cinco secciones informativas y tres funciones que guardan datos, todas a un clic de la página de inicio.</p>
-<div class="mapa">
+<section id="mapa">
+<h2 class="titulo"><span class="num">4</span>Mapa del sitio</h2>
+<p>La web se organiza en cinco secciones informativas y tres funciones que guardan datos, todas a un clic de la página de inicio.</p>
+<figure class="cuadro" style="margin-left:0;margin-right:0">
 <div class="raiz"><strong>Inicio</strong><span>dantelz.org.ar</span></div>
-<div class="linea" aria-hidden="true"></div>
+<div class="bajada" aria-hidden="true"></div>
 <div class="grupos">
 <div class="grupo">
-<h3>Contenido informativo</h3>
-<div class="secciones">
-<div class="seccion"><strong>La Dante</strong><code>/la-dante</code><span>Historia, sede y equipo</span></div>
-<div class="seccion"><strong>Cursos</strong><code>/cursos</code><span>Para adultos, por nivel</span></div>
-<div class="seccion"><strong>Certificación</strong><code>/certificacion</code><span>Exámenes oficiales</span></div>
-<div class="seccion"><strong>Agenda</strong><code>/agenda</code><span>Eventos por mes</span></div>
-<div class="seccion"><strong>Contacto</strong><code>/contacto</code><span>Mapa, horarios, WhatsApp</span></div>
+<h4>Contenido informativo</h4>
+<div class="items">
+<div class="item"><strong>La Dante</strong><span>Historia, sede y equipo</span></div>
+<div class="item"><strong>Cursos</strong><span>Para adultos, por nivel</span></div>
+<div class="item"><strong>Certificación</strong><span>Exámenes oficiales</span></div>
+<div class="item"><strong>Agenda</strong><span>Eventos por mes</span></div>
+<div class="item"><strong>Contacto</strong><span>Mapa, horarios, WhatsApp</span></div>
 </div>
 </div>
-<div class="grupo datos">
-<h3>Necesitan base de datos</h3>
-<div class="secciones">
-<div class="seccion"><strong>Test de nivel</strong><code>/test-de-nivel</code><span>Gratis y sin registrarse</span></div>
-<div class="seccion"><strong>Área de alumnos</strong><code>/alumnos</code><span>Inscripción y pagos</span></div>
-<div class="seccion"><strong>Panel de secretaría</strong><code>/admin, fuera del menú</code><span>Cursos, agenda e inscriptos</span></div>
+<div class="grupo datos-b">
+<h4>Necesitan base de datos</h4>
+<div class="items">
+<div class="item"><strong>Test de nivel</strong><span>Gratis y sin registrarse</span></div>
+<div class="item"><strong>Área de alumnos</strong><span>Inscripción y pagos</span></div>
+<div class="item"><strong>Panel de secretaría</strong><span>Cursos, agenda e inscriptos</span></div>
 </div>
 </div>
 </div>
-</div>
-<p class="nota">El menú superior muestra La Dante, Cursos, Test de nivel, Certificación, Agenda y Contacto, más un botón destacado «Ingresar / Inscribirme». El test de nivel también se enlaza desde cada curso. El pie de página lleva dirección, horarios de secretaría, redes, WhatsApp y la política de privacidad.</p>
-</div>
+<figcaption class="leyenda">Figura 1. Secciones de la web. El panel de secretaría no aparece en el menú.</figcaption>
+</figure>
+<p>El menú superior muestra La Dante, Cursos, Test de nivel, Certificación, Agenda y Contacto, más un botón destacado «Ingresar / Inscribirme». El test de nivel también se enlaza desde cada curso. El pie de página lleva dirección, horarios de secretaría, redes, WhatsApp y la política de privacidad.</p>
 </section>
 
-<section class="bloque" id="funcionalidades">
-<div class="wrap">
-<h2>Funcionalidades clave</h2>
-<p class="lead">Cuatro partes de la web van más allá de mostrar información: los cursos con su inscripción online, el test de nivel, el área de alumnos y el panel de la secretaría.</p>
-<h3>Cursos e inscripción</h3>
+<section id="funcionalidades">
+<h2 class="titulo"><span class="num">5</span>Funcionalidades clave</h2>
+<p>Cuatro partes de la web van más allá de mostrar información: los cursos con su inscripción online, el test de nivel, el área de alumnos y el panel de la secretaría.</p>
+<h3>5.1 Cursos e inscripción</h3>
 <ul>
 <li>Los cursos son para adultos, presenciales y virtuales.</li>
 <li>Cada curso muestra nivel, modalidad, profesora, días y horario, fechas, duración, cuota mensual, cantidad de cuotas y matrícula.</li>
@@ -193,27 +191,27 @@ td.monto{font-weight:800;color:var(--navy);white-space:nowrap}
 <li>Se piden nombre completo, DNI, fecha de nacimiento, celular, mail y el celular de un contacto de emergencia.</li>
 <li>La matrícula y la primera cuota se pagan con Mercado Pago, tarjeta de crédito o débito, o transferencia bancaria. Con Mercado Pago o tarjeta, la inscripción queda confirmada al momento. Con transferencia, el alumno manda el comprobante a administracion@dantelz.net.ar y la inscripción queda pendiente hasta que administración confirma el pago.</li>
 </ul>
-<h3>Reseñas de Google</h3>
+<h3>5.2 Reseñas de Google</h3>
 <ul>
 <li>La home muestra el puntaje promedio de la Dante en Google y tres reseñas reales de alumnos, con nombre, fecha y un enlace para ver todas en Google.</li>
 <li>Las reseñas se eligen y se cargan desde el panel de secretaría, copiadas tal cual del perfil de Google. Mostrarlas automáticamente se puede sumar más adelante, pero el servicio de Google tiene costo por uso.</li>
 <li>Un botón invita a los alumnos a dejar su reseña en Google, para que haya cada vez más.</li>
 </ul>
-<h3>Test de nivel</h3>
+<h3>5.3 Test de nivel</h3>
 <ul>
 <li>Online, gratuito y sin necesidad de registrarse.</li>
 <li>Unas 20 a 30 preguntas de opción múltiple, en 10 a 15 minutos. Las preguntas y los puntajes de corte los definen los docentes.</li>
 <li>Al terminar, muestra el nivel sugerido y un botón para ver ese curso o consultar por WhatsApp.</li>
 <li>Opcionalmente, la persona deja su mail para que la secretaría la contacte.</li>
 </ul>
-<h3>Área de alumnos</h3>
+<h3>5.4 Área de alumnos</h3>
 <ul>
 <li>Cada alumno crea su cuenta con su mail y una contraseña la primera vez que se inscribe.</li>
 <li>Sus datos quedan guardados: los años siguientes solo los revisa, elige el curso y paga.</li>
 <li>Desde su cuenta ve sus cursos y el estado de sus pagos.</li>
 <li>Como los cursos son solo para adultos, cada cuenta es del propio alumno.</li>
 </ul>
-<h3>Panel de la secretaría</h3>
+<h3>5.5 Panel de la secretaría</h3>
 <ul>
 <li>Acceso solo para el personal autorizado, sin enlace visible en el menú.</li>
 <li>Carga y edición de cursos: nombre, nivel, modalidad, profesora, días, horario, fechas, cuota, cantidad de cuotas, matrícula, cupo y descripción. Cada curso se publica o queda como borrador.</li>
@@ -221,27 +219,23 @@ td.monto{font-weight:800;color:var(--navy);white-space:nowrap}
 <li>Inscriptos por curso, con cupo, búsqueda, filtros y exportación a planilla de cálculo. Cuando llega un comprobante de transferencia, la secretaría marca el pago como recibido y el alumno recibe la confirmación por mail.</li>
 <li>Resultados del test de nivel de quienes dejaron su contacto, y elección de las reseñas de Google que se muestran en la home.</li>
 </ul>
-</div>
 </section>
 
-<section class="bloque" id="boceto">
-<div class="wrap">
-<h2>Boceto navegable</h2>
-<p class="lead">Un primer boceto de las pantallas principales, con la identidad de la Dante. Los botones funcionan: se puede probar el test de nivel, filtrar cursos, recorrer la inscripción y editar un curso en el panel. Los datos son de ejemplo.</p>
-<div class="pantallas">
-<a class="pantalla" href="boceto/inicio.html"><strong>Inicio</strong><span>Test de nivel, próximos cursos, reseñas de Google y agenda por mes.</span><em>Abrir</em></a>
-<a class="pantalla" href="boceto/cursos.html"><strong>Cursos</strong><span>Filtros por nivel y modalidad, con profesora, horarios y precio en cada curso.</span><em>Abrir</em></a>
-<a class="pantalla" href="boceto/inscripcion.html"><strong>Inscripción</strong><span>Cuatro pasos: curso, datos, pago con Mercado Pago, tarjeta o transferencia, y confirmación.</span><em>Abrir</em></a>
-<a class="pantalla" href="boceto/panel.html"><strong>Panel de secretaría</strong><span>Lista de cursos y formulario para crear o editar uno.</span><em>Abrir</em></a>
-</div>
-<p class="nota">En el celular, el menú se convierte en un botón «Menú» que despliega las opciones. Para verlo, abrí el boceto desde el teléfono o achicá la ventana del navegador.</p>
-</div>
+<section id="boceto">
+<h2 class="titulo"><span class="num">6</span>Boceto navegable</h2>
+<p>Acompaña esta propuesta un primer boceto de las pantallas principales, con la identidad de la Dante. Los botones funcionan y los datos son de ejemplo.</p>
+<ul>
+<li><a href="boceto/inicio.html">Inicio</a>: test de nivel, próximos cursos, reseñas de Google y agenda por mes.</li>
+<li><a href="boceto/cursos.html">Cursos</a>: filtros por nivel y modalidad, con profesora, horarios y precio en cada curso.</li>
+<li><a href="boceto/inscripcion.html">Inscripción</a>: curso, datos, pago con Mercado Pago, tarjeta o transferencia, y confirmación.</li>
+<li><a href="boceto/panel.html">Panel de secretaría</a>: lista de cursos y formulario para crear o editar uno.</li>
+</ul>
+<p class="nota">En el celular, el menú se convierte en un botón «Menú» que despliega las opciones.</p>
 </section>
 
-<section class="bloque" id="diseno">
-<div class="wrap">
-<h2>Diseño</h2>
-<p class="lead">El diseño sigue la identidad que la Dante ya usa en redes, para que la web y las publicaciones se reconozcan como parte de lo mismo.</p>
+<section id="diseno">
+<h2 class="titulo"><span class="num">7</span>Diseño</h2>
+<p>El diseño sigue la identidad que la Dante ya usa en redes, para que la web y las publicaciones se reconozcan como parte de lo mismo.</p>
 <ul>
 <li><strong>Identidad:</strong> logo, colores y tipografías de la institución, con fotos reales de la sede, las clases y los eventos.</li>
 <li><strong>Pensada primero para el celular:</strong> muchas visitas van a llegar desde Instagram y WhatsApp, así que cada pantalla se diseña para el teléfono y después se adapta a la computadora.</li>
@@ -249,13 +243,11 @@ td.monto{font-weight:800;color:var(--navy);white-space:nowrap}
 <li><strong>Proceso:</strong> primero un boceto de la página de inicio para validar el estilo, después el resto de las páginas con ese mismo criterio. Cada etapa se revisa con la dirección antes de programarla.</li>
 <li><strong>Referencias:</strong> de <a href="https://www.dante.edu.ar/" target="_blank" rel="noopener">dante.edu.ar</a> se toman las tarjetas de curso con toda la información a la vista; de <a href="https://ladante.com.ar/agenda/" target="_blank" rel="noopener">ladante.com.ar</a>, la agenda de eventos agrupada por mes.</li>
 </ul>
-</div>
 </section>
 
-<section class="bloque" id="tecnologia">
-<div class="wrap">
-<h2>Tecnología, dominios y datos personales</h2>
-<p class="lead">La web se construye con herramientas estándar y de bajo costo de mantenimiento, y los datos de los alumnos quedan protegidos.</p>
+<section id="tecnologia">
+<h2 class="titulo"><span class="num">8</span>Tecnología, dominios y datos personales</h2>
+<p>La web se construye con herramientas estándar y de bajo costo de mantenimiento, y los datos de los alumnos quedan protegidos.</p>
 <ul>
 <li><strong>Sitio:</strong> HTML, CSS y JavaScript, publicado en un hosting gratuito con certificado de seguridad (https), como Netlify, Vercel o Cloudflare Pages.</li>
 <li><strong>Inicio de sesión y base de datos:</strong> un servicio especializado que ya resuelve el registro, las contraseñas y el almacenamiento seguro (por ejemplo Supabase o Firebase), en lugar de programarlo desde cero.</li>
@@ -264,30 +256,29 @@ td.monto{font-weight:800;color:var(--navy);white-space:nowrap}
 <li><strong>Propiedad:</strong> las cuentas de hosting, dominios y base de datos quedan a nombre de la Dante, con acceso compartido conmigo mientras dure el proyecto.</li>
 <li><strong>Pagos:</strong> con Mercado Pago, tarjeta o transferencia. Mercado Pago y tarjeta se cobran a través de Mercado Pago, que acepta tarjetas de crédito y débito: se paga en su página segura y la web no guarda datos de tarjetas. La transferencia se confirma con el comprobante que llega a administracion@dantelz.net.ar.</li>
 </ul>
-</div>
 </section>
 
-<section class="bloque" id="calendario">
-<div class="wrap">
-<h2>Etapas y calendario</h2>
-<p class="lead">El proyecto se hace en dos etapas: la web informativa y el test de nivel salen a principios de febrero, y la inscripción online queda funcionando a fin de febrero, antes del inicio de clases del ciclo 2027.</p>
-<ol class="etapas">
-<li class="etapa"><strong>Aprobación</strong><span class="cuando">Diciembre 2026</span><p>Propuesta y primeros materiales.</p><span class="hito">Propuesta aprobada</span></li>
-<li class="etapa"><strong>Diseño</strong><span class="cuando">Enero, 1.ª quincena</span><p>Todas las páginas, a partir del boceto.</p><span class="hito">Diseño aprobado</span></li>
-<li class="etapa destacada"><strong>Etapa 1</strong><span class="cuando">Enero, 2.ª quincena</span><p>Web informativa y test de nivel.</p><span class="hito">Web en línea</span></li>
-<li class="etapa"><strong>Etapa 2</strong><span class="cuando">Febrero 2027</span><p>Inscripción y pago, área de alumnos y panel de secretaría.</p><span class="hito">Inscripción online</span></li>
-</ol>
-<p class="nota">Cada etapa empieza cuando la dirección aprueba la anterior. Las fechas tienen un margen de una semana y dependen de que los materiales de la institución lleguen a tiempo.</p>
-</div>
+<section id="calendario">
+<h2 class="titulo"><span class="num">9</span>Etapas y calendario</h2>
+<p>El proyecto se hace en dos etapas: la web informativa y el test de nivel salen a principios de febrero, y la inscripción online queda funcionando a fin de febrero, antes del inicio de clases del ciclo 2027.</p>
+<div class="tabla"><table class="cronograma">
+<thead><tr><th scope="col">Etapa</th><th scope="col">Cuándo</th><th scope="col">Qué incluye</th><th scope="col">Se cierra con</th></tr></thead>
+<tbody>
+<tr><td>Aprobación</td><td>Diciembre 2026</td><td>Propuesta y primeros materiales</td><td>Propuesta aprobada</td></tr>
+<tr><td>Diseño</td><td>Enero, 1.ª quincena</td><td>Todas las páginas, a partir del boceto</td><td>Diseño aprobado</td></tr>
+<tr><td>Etapa 1</td><td>Enero, 2.ª quincena</td><td>Web informativa y test de nivel</td><td>Web en línea</td></tr>
+<tr><td>Etapa 2</td><td>Febrero 2027</td><td>Inscripción y pago, área de alumnos y panel de secretaría</td><td>Inscripción online</td></tr>
+</tbody>
+</table></div>
+<p>Cada etapa empieza cuando la dirección aprueba la anterior. Las fechas tienen un margen de una semana y dependen de que los materiales de la institución lleguen a tiempo.</p>
 </section>
 
-<section class="bloque" id="inversion">
-<div class="wrap">
-<h2>Inversión y mantenimiento</h2>
-<p class="lead">El presupuesto se divide en honorarios por etapa y costos fijos que la institución paga directamente al proveedor.</p>
-<div class="tabla-wrap">
-<table>
-<thead><tr><th scope="col">Concepto</th><th scope="col">Quién lo paga</th><th scope="col">Frecuencia</th><th scope="col">Monto (ARS)</th></tr></thead>
+<section id="inversion">
+<h2 class="titulo"><span class="num">10</span>Inversión y mantenimiento</h2>
+<p>El presupuesto se divide en honorarios por etapa y costos fijos que la institución paga directamente al proveedor.</p>
+<div class="tabla">
+<table class="costos">
+<thead><tr><th scope="col">Concepto</th><th scope="col">Quién lo paga</th><th scope="col">Frecuencia</th><th scope="col">Monto</th></tr></thead>
 <tbody>
 <tr><td>Etapa 1: diseño y web institucional con test de nivel</td><td>Institución a Camila</td><td>Un pago o hasta 4 cuotas</td><td class="monto">ARS 500.000</td></tr>
 <tr><td>Etapa 2: área de alumnos y panel de secretaría</td><td>Institución a Camila</td><td>Un pago o hasta 4 cuotas</td><td class="monto">ARS 800.000</td></tr>
@@ -299,17 +290,16 @@ td.monto{font-weight:800;color:var(--navy);white-space:nowrap}
 </table>
 </div>
 <p class="nota">Mercado Pago cobra una comisión por cada pago hecho con Mercado Pago o con tarjeta; las transferencias no pasan por esa comisión.</p>
-<p class="nota">La base de datos se arma con Supabase. Su plan gratuito alcanza para el volumen de la Dante, pero pausa el proyecto después de una semana sin actividad y no incluye copias de seguridad automáticas; mientras se use, se programa una copia semanal. El plan Pro, desde USD 25 por mes, suma copias diarias y nunca se pausa: es lo recomendable una vez que haya inscripciones reales. <a href="https://supabase.com/pricing" target="_blank" rel="noopener">Precios de Supabase</a>.</p>
+<p class="nota">La base de datos se arma con Supabase. Su plan gratuito alcanza para el volumen de la Dante, pero pausa el proyecto después de una semana sin actividad y no incluye copias de seguridad automáticas; mientras se use, se programa una copia semanal. El plan Pro, desde USD 25 por mes, suma copias diarias y nunca se pausa: es lo recomendable una vez que haya inscripciones reales (<a href="https://supabase.com/pricing" target="_blank" rel="noopener">precios de Supabase</a>).</p>
 <p class="nota">Cuando la web nueva esté en línea, se puede dar de baja el plan de DonWeb de la web actual y la institución ahorra ese gasto. Antes hay que confirmar que el mail de administracion@dantelz.net.ar no depende de ese plan, para no cortarlo.</p>
 <p class="nota"><strong>Forma de pago:</strong> cada etapa se puede pagar en un solo pago o, si hace falta, en hasta 4 cuotas mensuales (por ejemplo, ARS 125.000 por mes en la etapa 1 y ARS 200.000 por mes en la etapa 2). El presupuesto vale por 15 días y los montos se ajustan cada 6 meses.</p>
-</div>
 </section>
 
-</main>
-
 <footer class="pie">
-<div class="damero" aria-hidden="true"></div>
-<div class="wrap firma" style="padding-top:24px">Propuesta de Camila Fariña para el Instituto Dante Alighieri de Lomas de Zamora · diciembre de 2026</div>
+<span>Propuesta web · Instituto Dante Alighieri de Lomas de Zamora</span>
+<span>Camila Fariña · Diciembre de 2026</span>
 </footer>
+
+</article>
 </body>
 </html>
